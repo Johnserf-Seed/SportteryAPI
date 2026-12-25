@@ -18,13 +18,13 @@
     "mcp:smoke": "node --no-warnings --experimental-strip-types scripts/mcp-smoke.ts"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261029.1",
-    "typescript": "^7.0.2",
-    "wrangler": "^4.155.0"
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.176.0"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
-    "undici": "^6.29.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "undici": "^6.29.2",
     "zod": "^4.6.7"
   }
 }
